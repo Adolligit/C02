@@ -6,13 +6,13 @@
 /*   By: adelson <adelson@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/16 16:03:27 by adelson           #+#    #+#             */
-/*   Updated: 2026/03/16 16:20:10 by adelson          ###   ########.fr       */
+/*   Updated: 2026/03/16 17:20:57 by adelson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-char *ft_strcpy(char *dest, char *src)
+char	*ft_strcpy(char *dest, char *src)
 {
-	int i;
+	int	i;
 
 	i = 0;
 	while (src[i])
