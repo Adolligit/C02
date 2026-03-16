@@ -6,14 +6,13 @@
 /*   By: adelson <adelson@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/03/16 16:27:33 by adelson           #+#    #+#             */
-/*   Updated: 2026/03/16 16:55:42 by adelson          ###   ########.fr       */
+/*   Updated: 2026/03/16 17:19:10 by adelson          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
 char	*ft_strncpy(char *dest, char *src, unsigned int n)
 {
-	unsigned int i;
+	unsigned int	i;
 
 	i = 0;
 	while (i < n)
@@ -24,6 +23,7 @@ char	*ft_strncpy(char *dest, char *src, unsigned int n)
 	return (dest);
 }
 
+// #include <stdio.h>
 // int	main (void)
 // {
 // 	char src[] = "Hello, World!";
